@@ -1,0 +1,13 @@
+pack_id: mbti_assessment
+name: MBTI Assessment
+category: personal
+status: active
+version: 1.0.0
+estimated_turns: 16-24
+description: >
+  Conversational MBTI personality typing. Situational questions, not checkboxes.
+  Typed across all four dimensions with a full profile deliverable.
+  16 possible types.
+author: TMOS13, LLC
+deliverable: mbti_profile
+tags: [personal, assessment, MBTI, personality, psychology]
